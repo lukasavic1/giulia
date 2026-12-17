@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Giulia — Ljubavna priča u pet činova</title>
+<meta name="description" content="Giulia, italijanski restoran u Galeriji Beograd. Prava italijanska hrana ravno iz srca.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="is-loading">
+
+<!-- ═══════════ ZAVESA / PRELOADER ═══════════ -->
+<div class="curtain" aria-hidden="true">
+  <div class="curtain__panel curtain__panel--l"></div>
+  <div class="curtain__panel curtain__panel--r"></div>
+  <div class="curtain__center">
+    <img class="curtain__logo" src="img/logo.svg" alt="">
+    <p class="curtain__kicker">Ljubavna priča u pet činova</p>
+    <p class="curtain__count"><span class="js-count">0</span>%</p>
+  </div>
+</div>
+
+<!-- ═══════════ HEADER ═══════════ -->
+<header class="nav">
+  <a class="nav__link nav__link--res" href="#rezervacije" data-magnetic>Rezervacije</a>
+  <a class="nav__logo" href="#prolog" aria-label="Giulia"><img src="img/logo.svg" alt="Giulia — Italian Restaurant"></a>
+  <div class="nav__act">
+    <span class="nav__act-label js-act-label">Prolog</span>
+    <svg class="nav__ring" viewBox="0 0 40 40"><circle cx="20" cy="20" r="17"/><circle class="js-ring" cx="20" cy="20" r="17"/></svg>
+  </div>
+</header>
+
+<div class="cursor" aria-hidden="true"><span class="cursor__label js-cursor-label"></span></div>
+<div class="grain" aria-hidden="true"></div>
+
+<main>
+
+  <!-- ═══════════ PROLOG ═══════════ -->
+  <section id="prolog" class="prolog" data-act="Prolog">
+    <div class="prolog__media">
+      <video class="prolog__video js-hero-video" poster="img/hero-img.jpg" muted playsinline loop preload="auto"></video>
+      <div class="prolog__shade"></div>
+    </div>
+    <div class="prolog__content">
+      <p class="eyebrow js-fade">Italian restaurant · Galerija Beograd</p>
+      <h1 class="prolog__title">
+        <span class="line js-split">Prava italijanska hrana</span>
+        <span class="line js-split"><em>ravno iz srca.</em></span>
+      </h1>
+    </div>
+    <div class="scroll-hint js-fade">
+      <span>Skroluj — predstava počinje</span>
+      <i></i>
+    </div>
+  </section>
+
+  <!-- ═══════════ ČIN I — VERONA ═══════════ -->
+  <section id="verona" class="verona" data-act="Čin I">
+    <div class="verona__sticky">
+      <div class="verona__bg"><img src="img/verona.jpg" alt="Ponte Pietra u Veroni noću"></div>
+      <div class="verona__mask"></div>
+      <div class="verona__inner">
+        <p class="act-num">Čin I</p>
+        <h2 class="verona__title"><span>Verona,</span> <em>XVI vek</em></h2>
+        <p class="verona__story js-words">Mlada dama zaljubljuje se u princa iz rivalske porodice, po imenu Romeo. Možda znate kako se priča završava. Ali za neke od nas — to je bio samo početak.</p>
+        <p class="verona__sign">Njeno ime bilo je <em>Giulia.</em></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ ČIN II — TIRAMISU (scroll sekvenca) ═══════════ -->
+  <section id="tiramisu" class="seq" data-act="Čin II" data-frames="frames/tiramisu" data-count="121" data-fallback="img/image-10.jpg">
+    <div class="seq__sticky">
+      <canvas class="seq__canvas"></canvas>
+      <div class="seq__vignette"></div>
+
+      <div class="seq__intro">
+        <p class="act-num">Čin II</p>
+        <h2 class="seq__title">Zaljubili smo se<br><em>u tiramisu.</em></h2>
+      </div>
+
+      <ul class="layers">
+        <li class="layer layer--1"><span class="layer__n">01</span><b>Kakao</b><small>Gorko-sladak početak svake priče</small></li>
+        <li class="layer layer--2"><span class="layer__n">02</span><b>Maskarpone krema</b><small>Mekana kao prvi pogled</small></li>
+        <li class="layer layer--3"><span class="layer__n">03</span><b>Savoiardi + espresso</b><small>Natopljeni sveže kuvanom Giulia kafom</small></li>
+        <li class="layer layer--4"><span class="layer__n">04</span><b>Ljubav</b><small>Beskrajna i bezuslovna — tajni sastojak</small></li>
+      </ul>
+
+      <div class="seq__outro">
+        <p class="seq__outro-k">Tradicionalna Italija</p>
+        <p class="seq__outro-t">Tiramisu <span>800 rsd</span></p>
+      </div>
+
+      <div class="seq__progress"><i class="js-seq-bar"></i></div>
+    </div>
+  </section>
+
+  <!-- ═══════════ CITAT ═══════════ -->
+  <section class="quote" data-act="Čin II">
+    <p class="quote__row quote__row--a js-marquee-x" data-dir="-1">Italijani kažu da stomak vlada srcem · Italijani kažu da stomak vlada srcem ·</p>
+    <p class="quote__row quote__row--b js-marquee-x" data-dir="1"><em>A kako zadovoljiti vladara?</em> · <em>A kako zadovoljiti vladara?</em> ·</p>
+  </section>
+
+  <!-- ═══════════ ČIN III — KUHINJA / MENI ═══════════ -->
+  <section id="meni" class="menu" data-act="Čin III">
+    <div class="menu__sticky">
+      <div class="menu__head">
+        <p class="act-num">Čin III</p>
+        <h2 class="menu__title">Kuhinja je <em>naš hram.</em></h2>
+        <p class="menu__lede">Od lokalnih ukusa Veneta, pa niže, na jug. Domaća pasta, pica iz peći i najsočniji sladoled po posebnom receptu.</p>
+      </div>
+      <div class="menu__track js-track">
+        <article class="dish" data-cursor="Ukus">
+          <figure><img src="img/image-1.jpg" alt="Pica Burattina"></figure>
+          <p class="dish__cat">Pice</p><h3>Burattina</h3>
+          <p class="dish__desc">Rikota, pesto, pršuta, buratina, masline, čeri paradajz</p>
+          <p class="dish__price">1.890</p>
+        </article>
+        <article class="dish" data-cursor="Ukus">
+          <figure><img src="img/image-11.jpg" alt="Pica Proscutto"></figure>
+          <p class="dish__cat">Pice</p><h3>Proscutto</h3>
+          <p class="dish__desc">Pelat, pršuta, mocarela, rukola, čeri paradajz, masline</p>
+          <p class="dish__price">1.490</p>
+        </article>
+        <article class="dish" data-cursor="Ukus">
+          <figure><img src="img/image-5.jpg" alt="Arancini"></figure>
+          <p class="dish__cat">Start</p><h3>Arancini</h3>
+          <p class="dish__desc">Sicilijanski zalogaji: panirane loptice od pirinča sa ndujom i mocarelom</p>
+          <p class="dish__price">990</p>
+        </article>
+        <article class="dish" data-cursor="Ukus">
+          <figure><img src="img/image-3.jpg" alt="Bistecca di manzo"></figure>
+          <p class="dish__cat">Glavna jela</p><h3>Bistecca di manzo</h3>
+          <p class="dish__desc">Sveže grilovani biftek sa grilovanim povrćem i sosom od crvenog vina</p>
+          <p class="dish__price">3.350</p>
+        </article>
+        <article class="dish" data-cursor="Ukus">
+          <figure><img src="img/concept-slider2-02.jpg" alt="Branzino"></figure>
+          <p class="dish__cat">Glavna jela</p><h3>Branzino</h3>
+          <p class="dish__desc">Filet brancina, sotirani brokoli, konfitirani čeri i salsa verde</p>
+          <p class="dish__price">2.850</p>
+        </article>
+        <article class="dish" data-cursor="Ukus">
+          <figure><img src="img/image-8.jpg" alt="Zuppa di pomodoro"></figure>
+          <p class="dish__cat">Supe</p><h3>Zuppa di pomodoro</h3>
+          <p class="dish__desc">Domaća paradajz čorba</p>
+          <p class="dish__price">590</p>
+        </article>
+        <article class="dish" data-cursor="Ukus">
+          <figure><img src="img/image-10.jpg" alt="Tiramisu"></figure>
+          <p class="dish__cat">Dezerti</p><h3>Tiramisu</h3>
+          <p class="dish__desc">Tradicionalna Italija</p>
+          <p class="dish__price">800</p>
+        </article>
+        <a class="dish dish--more" href="#rezervacije" data-cursor="Rezerviši">
+          <span>Ceo meni</span><em>+90 jela</em>
+          <i>→</i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ ČIN IV — VINO ═══════════ -->
+  <section id="vino" class="wine" data-act="Čin IV">
+    <div class="wine__sticky">
+      <div class="wine__media">
+        <video class="js-wine-video" poster="img/concept-slider2-02.jpg" muted playsinline loop preload="metadata"></video>
+      </div>
+      <div class="wine__copy">
+        <p class="act-num">Čin IV</p>
+        <h2 class="wine__title">Prosecco i Pinot Grigio<br><em>rođeni su ovde.</em></h2>
+        <p class="wine__lede">U Venetu. Intenzivna crvena, oštra bela — vinska karta koja priča istu priču kao i meni.</p>
+        <ul class="wine__list">
+          <li><span>Valdo Blanc de Blancs</span><i>Treviso, Veneto</i><b>3.600</b></li>
+          <li><span>Astoria Prosecco Galie</span><i>Glera, Veneto</i><b>4.650</b></li>
+          <li><span>Minini Pinot Grigio</span><i>Venezie</i><b>3.800</b></li>
+          <li><span>Tenuta Santa Maria</span><i>Corvina · Verona</i><b>4.800</b></li>
+          <li><span>Valpolicella Classico Superiore</span><i>Valpolicella</i><b>6.500</b></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ ČIN V — BEOGRAD ═══════════ -->
+  <section id="beograd" class="space" data-act="Čin V">
+    <div class="space__head">
+      <p class="act-num">Čin V</p>
+      <h2 class="space__title"><span class="js-split">Od Verone</span><br><em class="js-split">do Beograda na vodi.</em></h2>
+    </div>
+    <div class="space__grid">
+      <figure class="space__img space__img--a js-reveal"><img src="img/concept-slider1-01.jpg" alt="Enterijer restorana Giulia"></figure>
+      <figure class="space__img space__img--b js-reveal"><img src="img/concept-slider1-03.jpg" alt="Sto od mermera"></figure>
+      <div class="space__text">
+        <p class="big-italic">Masivni art deco bar od <em>belog mermera</em>, uz italijansko svetlo iz sredine XX veka — za dodatni sjaj.</p>
+      </div>
+      <figure class="space__img space__img--c js-reveal"><img src="img/concept-slider1-04.jpg" alt="Art deco bar"></figure>
+      <figure class="space__img space__img--d js-reveal"><img src="img/galerija.jpg" alt="Galerija Beograd u sumrak"></figure>
+    </div>
+  </section>
+
+  <!-- ═══════════ REZERVACIJE / FINALE ═══════════ -->
+  <section id="rezervacije" class="finale" data-act="Finale">
+    <p class="finale__k">Kraj? Ne. Tek početak.</p>
+    <a class="finale__cta" href="tel:+381116185567" data-magnetic data-cursor="Pozovi">
+      <span>Rezerviši sto</span>
+    </a>
+    <div class="finale__info">
+      <div><p class="lbl">Adresa</p><p>Bulevar Vudro Vilsona 12<br>Galerija Beograd</p></div>
+      <div><p class="lbl">Radno vreme</p><p>Ponedeljak — Nedelja<br>08:00 — 24:00</p></div>
+      <div><p class="lbl">Kontakt</p><p><a href="tel:+381116185567">+381 11 618 55 67</a><br><a href="mailto:restoran@giulia.rs">restoran@giulia.rs</a></p></div>
+    </div>
+    <div class="finale__marquee"><p class="js-marquee-x" data-dir="-1">Buon appetito · Buon appetito · Buon appetito · Buon appetito ·</p></div>
+    <footer class="foot"><span>© Giulia Italian Restaurant</span><span class="foot__credit">Foto Verona: Coaterflagman, CC BY 4.0 · Foto Galerija: Sava52Bogdanovic, CC BY-SA 4.0 — Wikimedia Commons</span><span>Koncept sajta — demo</span></footer>
+  </section>
+
+</main>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
